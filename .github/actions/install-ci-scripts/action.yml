@@ -9,15 +9,28 @@ inputs:
   python-version:
     description: Installed Python version
     required: true
+  install-test-deps:
+    description: Also install the test dependency group (pytest, behave, etc.)
+    # 'true' until behave.yml on main passes this input: pull_request_target
+    # runs main's behave.yml with this action from the PR checkout, so a
+    # 'false' default leaves behave uninstalled. Flipped to 'false' in uv PR 4.
+    default: 'true'
+    required: false
 runs:
   using: composite
   steps:
   - name: Setup venv
     shell: bash
     working-directory: ${{ inputs.working-directory }}
+    env:
+      UV_PROJECT_ENVIRONMENT: ${{ github.workspace }}/${{ inputs.working-directory }}/ve1
+      # pin uv to the version setup-python installed
+      UV_PYTHON: ${{ inputs.python-version }}
+      INSTALL_TEST_DEPS: ${{ inputs.install-test-deps }}
     run: |
-      # set up python
-      python3 -m venv ve1
       cd scripts
-      ../ve1/bin/pip3 install -r requirements.txt
-      ../ve1/bin/pip3 install .
+      if [[ "${INSTALL_TEST_DEPS}" == "true" ]]; then
+        uv sync --locked --group test
+      else
+        uv sync --locked
+      fi
