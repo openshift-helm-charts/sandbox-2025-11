@@ -11,7 +11,10 @@ inputs:
     required: true
   install-test-deps:
     description: Also install the test dependency group (pytest, behave, etc.)
-    default: 'false'
+    # 'true' until behave.yml on main passes this input: pull_request_target
+    # runs main's behave.yml with this action from the PR checkout, so a
+    # 'false' default leaves behave uninstalled. Flipped to 'false' in uv PR 4.
+    default: 'true'
     required: false
 runs:
   using: composite
