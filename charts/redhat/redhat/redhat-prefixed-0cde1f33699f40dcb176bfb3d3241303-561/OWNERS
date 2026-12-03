@@ -1,0 +1,10 @@
+chart:
+  name: redhat-prefixed-0cde1f33699f40dcb176bfb3d3241303-561
+  shortDescription: Test chart for testing chart submission workflows.
+publicPgpKey: null
+providerDelivery: false
+users:
+- githubUsername: openshift-helm-charts-bot
+vendor:
+  label: redhat
+  name: "Not Red Hat"
