@@ -1,0 +1,10 @@
+chart:
+  name: missing-prefix-cf74f6c548dc49ba8d2e793a94f0e41b-561
+  shortDescription: Test chart for testing chart submission workflows.
+publicPgpKey: null
+providerDelivery: false
+users:
+- githubUsername: openshift-helm-charts-bot
+vendor:
+  label: redhat
+  name: "Red Hat"
