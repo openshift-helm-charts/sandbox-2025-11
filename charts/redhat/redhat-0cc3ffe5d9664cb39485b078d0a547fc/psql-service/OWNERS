@@ -1,0 +1,10 @@
+chart:
+  name: psql-service
+  shortDescription: Test chart for testing chart submission workflows.
+publicPgpKey: null
+providerDelivery: False
+users:
+- githubUsername: openshift-helm-charts-bot
+vendor:
+  label: redhat-0cc3ffe5d9664cb39485b078d0a547fc
+  name: redhat-0cc3ffe5d9664cb39485b078d0a547fc
