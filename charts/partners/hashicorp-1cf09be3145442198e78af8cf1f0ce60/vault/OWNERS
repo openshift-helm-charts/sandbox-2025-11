@@ -1,0 +1,10 @@
+chart:
+  name: vault
+  shortDescription: Test chart for testing chart submission workflows.
+publicPgpKey: null
+providerDelivery: True
+users:
+- githubUsername: openshift-helm-charts-bot
+vendor:
+  label: hashicorp-1cf09be3145442198e78af8cf1f0ce60
+  name: hashicorp-1cf09be3145442198e78af8cf1f0ce60
