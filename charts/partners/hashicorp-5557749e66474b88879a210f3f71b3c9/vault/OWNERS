@@ -1,0 +1,10 @@
+chart:
+  name: vault
+  shortDescription: Test chart for testing chart submission workflows.
+publicPgpKey: null
+providerDelivery: False
+users:
+- githubUsername: unauthorized
+vendor:
+  label: hashicorp-5557749e66474b88879a210f3f71b3c9
+  name: hashicorp-5557749e66474b88879a210f3f71b3c9
