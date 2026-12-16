@@ -1,0 +1,10 @@
+chart:
+  name: vault-test-timeout
+  shortDescription: Test chart for testing chart submission workflows.
+publicPgpKey: null
+providerDelivery: False
+users:
+- githubUsername: openshift-helm-charts-bot
+vendor:
+  label: redhat-1fb6bbe15baf41f58cdd90a33fcad760
+  name: redhat-1fb6bbe15baf41f58cdd90a33fcad760
