@@ -1,0 +1,10 @@
+chart:
+  name: vault
+  shortDescription: Test chart for testing chart submission workflows.
+publicPgpKey: null
+providerDelivery: False
+users:
+- githubUsername: unauthorized
+vendor:
+  label: redhat-408bf372d2c242c088c2f627ab2dc235
+  name: redhat-408bf372d2c242c088c2f627ab2dc235
