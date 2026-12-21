@@ -1,0 +1,10 @@
+chart:
+  name: vault
+  shortDescription: Test chart for testing chart submission workflows.
+publicPgpKey: null
+providerDelivery: False
+users:
+- githubUsername: openshift-helm-charts-bot
+vendor:
+  label: redhat-5bece50e41a44e29b1f93e7c4da56bd4
+  name: redhat-5bece50e41a44e29b1f93e7c4da56bd4
