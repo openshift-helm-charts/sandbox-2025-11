@@ -1,0 +1,10 @@
+chart:
+  name: cryostat
+  shortDescription: Test chart for testing chart submission workflows.
+publicPgpKey: null
+providerDelivery: False
+users:
+- githubUsername: openshift-helm-charts-bot
+vendor:
+  label: redhat-3e688ef55a5142f8a4a4cc4bfd1ee329
+  name: redhat-3e688ef55a5142f8a4a4cc4bfd1ee329
